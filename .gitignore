@@ -61,3 +61,6 @@ backend/data/uploaded_raw_*
 backend/data/uploaded_data.csv
 *.pdf
 backend/data/*.pdf
+push_to_github.bat
+push_to_github.ps1
+*.token
